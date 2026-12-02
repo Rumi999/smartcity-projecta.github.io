@@ -16,7 +16,6 @@ window.SITE_CONFIG = {
     program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
     email: "alkhanir@mcmaster.ca"
-	email: "Samalank@mcmaster.ca"
 	
   },
 
