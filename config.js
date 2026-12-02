@@ -205,7 +205,7 @@ window.SITE_CONFIG = {
       "This section clarifies academic context, roles, tools, and sources. Clear attribution improves credibility and shows ethical data handling.",
 
     members: [
-      { name: "Rumi Alkhani", role: "NexGen Transit Solutions — SUMO Network Modeling, CAV & Signal Intervention Simulation, Speed-Density Analysis" }
+      { name: "Team 5", role: "NexGen Transit Solutions — SUMO Network Modeling, CAV & Signal Intervention Simulation, Speed-Density Analysis" }
     ],
 
     acknowledgments: [
