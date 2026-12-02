@@ -12,10 +12,10 @@ window.SITE_CONFIG = {
     // updated tagline text (big pill)
     tagline: "Course Project: Smart Cities and Communities",
 
-    studentName: "Rumi Alkhani",
+    studentName: "Rumi Alkhani, Viroz D'souza, Samuel Rosales, Oliver Naroose",
     program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
-    email: "alkhanir@mcmaster.ca"
+    email: "alkhanir@mcmaster.ca, dsouzv2@mcmaster.ca, @rosals2@mcmaster.ca, naruseo@mcmaster.ca "
   },
 
   disclaimer: {
