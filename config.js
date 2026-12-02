@@ -15,7 +15,8 @@ window.SITE_CONFIG = {
     studentName: "Rumi Alkhani, Viroz D'souza, Samuel Rosales, Oliver Naroose",
     program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
-    email: "alkhanir@mcmaster.ca, dsouzv2@mcmaster.ca, @rosals2@mcmaster.ca, naruseo@mcmaster.ca "
+    email: "alkhanir@mcmaster.ca , dsouzv2@mcmaster.ca, @rosals2@mcmaster.ca, naruseo@mcmaster.ca "
+	
   },
 
   disclaimer: {
