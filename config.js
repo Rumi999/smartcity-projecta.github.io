@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
     courseTag: "SMRTTECH 4SC3",
 
     // updated tagline text (big pill)
-    tagline: "Course Project: Smart Cities and Communities",
+    tagline: "Smart Cities and Communities: Group Project A",
 
     studentName: "Rumi Alkhani, Viroz D'souza, Samuel Rosales, Oliver Naroose",
     program: "Automation Engineering / Engineering",
