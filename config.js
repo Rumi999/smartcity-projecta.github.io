@@ -10,9 +10,9 @@ window.SITE_CONFIG = {
     courseTag: "SMRTTECH 4SC3",
 
     // updated tagline text (big pill)
-    tagline: "Smart Cities and Communities: Group Project A",
+    tagline: "Course Project: Smart Cities and Communities | Mini Project A",
 
-    studentName: "Rumi Alkhani, Viroz D'souza, Samuel Rosales, Oliver Naroose",
+    studentName: "Group 5 — NextGen Transit Solutions",
     program: "Automation Engineering / Engineering",
     university: "McMaster University, Canada",
     email: "alkhanir@mcmaster.ca"
