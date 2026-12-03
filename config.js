@@ -29,11 +29,11 @@ window.SITE_CONFIG = {
   },
 
   theme: {
-    heroBg: "#111111",
-    heroText: "#ffffff",
-    pageBg: "#f8fafc",
-    accent: "#7c3aed"
-  },
+  heroBg: "#142B45",
+  heroText: "#ffffff",
+  pageBg: "#f8fafc",
+  accent: "#3B82A0"
+},
 
   dividers: {
     dividerBg: "#f9f9f9",
