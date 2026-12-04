@@ -98,7 +98,7 @@ window.SITE_CONFIG = {
 
 "Evaluate and compare speed-density performance between a 100% HDV baseline and a 100% CAV.",
 
-"Design, implement, and assess Intervention X (adding an 8-second left-turn advanced green within a 60-second cycle).",
+"Design, implement, and assess Intervention X: extend the E145 main-road green from 30 s to 45 s and reduce the side-street green from 30 s to 15 s, keeping the 90-second cycle.",
 
 "Identify modeling limitations and outline empirical data collection and network-wide evaluation." 
     ]
