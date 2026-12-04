@@ -154,8 +154,8 @@ window.SITE_CONFIG = {
       {
         title: "Module 3: Operational Signal Modification (Intervention X)",
         bullets: [
-				  { text: "Diagnose heavy queueing and densities over 200 veh/km on Edge E145 in the 100% HDV baseline." },
-          { text: "Add an 8-second left-turn advanced green while keeping a 60-second cycle by reducing through green to 19s with yellow transitions." },
+		  { text: "Diagnose heavy queueing and densities over 200 veh/km on Edge E145 in the 100% HDV baseline." },
+          { text: "Re-allocate green time: main phase serving E145 extended from 30 s to 45 s, side-street phase reduced from 30 s to 15 s, cycle length kept at 90 s" },
           { text: "Execute Scenario C with a 100% HDV fleet under identical demand and geometry for before-and-after comparison." }
         ],
         image: "assets/img/image4.jpg"
@@ -195,7 +195,7 @@ window.SITE_CONFIG = {
 				"The 100% HDV baseline on Edge E145 exhibits two-regime clustering with severe congestion near jam density (fitted vf = 14.14 m/s, kj = 259.2 veh/km, R² = 0.963).",
 				"The 100% CAV scenario shifts points into low-density free-flow operation under 25 veh/km (fitted vf = 15.71 m/s, kj = 118.7 veh/km, R² = 0.882) due to shorter reaction times, smaller gaps, and zero driver imperfection.",
 				"Because CAV points lack high-density observations above 50 veh/km, the extrapolated kj value is unverified and represents an idealized 100% CAV best case rather than mixed traffic.",
-				"Intervention X (8s left-turn advanced green) eliminates 200+ veh/km queue clusters on Edge E145, clustering data around 10–20 veh/km with vf = 16.84 m/s and kj = 79.4 veh/km.",
+				"Intervention X (+15 s main-road green) eliminates 200+ veh/km queue clusters on Edge E145, clustering data around 10–20 veh/km with vf = 16.84 m/s and kj = 79.4 veh/km.",
 				"Reducing cross-street green time by 15s may shift delays to intersecting approaches, so empirical demand calibration, network-wide modeling, and corridor cost analysis are needed before municipal investment."
 			]
 		},
